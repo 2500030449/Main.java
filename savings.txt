@@ -1,0 +1,3 @@
+Total interest without prepayment: 20227.69
+Total interest with prepayment   : 20227.69
+Interest saved                   : 0.00
